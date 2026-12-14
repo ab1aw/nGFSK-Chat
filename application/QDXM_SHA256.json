@@ -1,0 +1,31 @@
+{
+  "release": "nGFSK-Chat v0.1.1 QDX-M Integration 1",
+  "files": {
+    "test_streaming.py": "9e4f6ac834ab16d72be405aec5b2b47d1ed85cecd109d11ecb698424f1bdd6de",
+    "requirements-demo.txt": "6bd31e587c06276bf231cec25395b5d4a0b1e38c4d2b00813b2dd96aad14f17a",
+    "prototype_io.py": "55eff930d37aabef23455d854bb7a8929bf0a6f1058e8ea9f54d6f942a682f18",
+    "loopback_demo.py": "2a8f3c75e4377b1f7ad99e18c84b3ef787829d591438f570edd670ca6d08bef5",
+    "streaming.py": "f6c5b20fbf4646ac55f357dffa6cde4072d0c0d417b320bc21b46e47d8766cfd",
+    "run_terminal.bat": "032b5820214ab69b0612f27f3f039c9923f6ee30c43753bb1815ee2484c31763",
+    "prototype_engine.py": "e0c26d5b2311090cc2fc181102390fbe8f6cf6623f605cc28f0f476a3cdf9522",
+    "VALIDATION.md": "351032f7d8cf4eb667f0f71a80492d4aa6d4ad166d3c91a866770f070684aa72",
+    "QDXM_RELEASE_NOTES.md": "ad75044eb2599d0d523c78ea884afd7962622b6cf22f7d71d1b61700bdda5ced",
+    "ngfsk.py": "8533fcf43e33f90dd55eeb06aac0985ad3fe32e1dfc7750e6edeae02aba68609",
+    "QDXM_INTEGRATION.md": "a17596da82eac553a6d987897118917f9df9651852c24f6bf83ed8f3be4ad8fe",
+    "terminal.py": "90c57ceb13b77878533da0e5cb4ca88fb60ae9fdadda0995ce267617dafbb784",
+    "test_qdxm.py": "2d85c8c4a5e2988c33f50fd1005ee2b325427b24e1099940384ff190e1a7f1b6",
+    "test_prototype.py": "a306f55a0075e330e02ca240069a137f6251d05c9073c260059ea80e6ee06493",
+    "QDXM_VALIDATION.md": "2458bfe30cf64707f779fa6945df7b92805fabe6c2d49be9e958ecca4c148c63",
+    "run_terminal.sh": "08ca90f0757a5a7dc7ee42931fb67ad3013433ca9662525973abc0daae9b7ede",
+    "requirements.txt": "70dbc3c8aa569d4526633ca17a7beb862f9176cfeea5d4c3e332016f865c4e24",
+    "test_ngfsk.py": "95dd3b18596602b6b8fd021e4a8ae5fd2cd91b22f80314c0f18aedc54bf04e57",
+    "README.md": "57f9f5bd93b6c39caa9d053f4c23d9e5091ad8f8117d98dd6661fced6c091a24",
+    "launch.py": "4ddbfb1bad3fafedd82ff767029db67068d580d3eaa29a5890ff2de038ce71d6",
+    "ARCHITECTURE.md": "9bd92a840b935515eef679a2a91c9c0f9fdd56e6b49e4ab88025e36261a981bc",
+    "receiver_dsp.py": "0d53b3b2de4c151892babd8ca1c2bfc8113c7ea5ad4974c7accb91dd731ca55e",
+    "qdxm.py": "e8c1c3d28c2a9e408333b6276dd38abe2269f45380f054c65c9a46d121530c51",
+    "test_receiver_dsp.py": "30b8c203b52f167336d916836cc87af192ed58e456bdfeae502d36913cb62535",
+    "RELEASE_NOTES.md": "dcd00ef7931da294d5b17829dfb64e51527ae30f4b8c39dc1c1162736c13576c",
+    "test_qdx_integration.py": "e5f9ef0d4a5973d15fa18c23d4f5a9734aa5fa8f36660aa1c5b1e88f102881d4"
+  }
+}
